@@ -53,6 +53,7 @@ loader.load(
 
 
   (gltf) => {
+    console.log("finished loading")
     object = gltf.scene;
     object.scale.set(50, 50, 50);
    const box = new THREE.Box3().setFromObject(object);
