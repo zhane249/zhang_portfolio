@@ -48,7 +48,7 @@ let objToRender = 'circuit';
 const loader = new GLTFLoader();
 
 loader.load(
-  "/zhang_portfolio/models/fullsizeME/testing final model.glb",
+  "/zhang_portfolio/models/fullsizeME/fullmodel.glb",
 
 
 
