@@ -48,7 +48,7 @@ let objToRender = 'circuit';
 const loader = new GLTFLoader();
 
 loader.load(
-  "/ccportfolio/models/PCB_Modern_06_GLTF/SM_PCB_Modern_06_Med_FIXED.gltf",
+  "/zhang_portfolio/models/PCB_Modern_06_GLTF/SM_PCB_Modern_06_Med_FIXED.gltf",
 
 
 
